@@ -19,7 +19,10 @@ public class AuthController {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
     }
-
+    @GetMapping("/")
+    public String home() {
+        return "redirect:/login";
+    }
     @GetMapping("/register")
     public String showRegisterPage() {
         return "register";
