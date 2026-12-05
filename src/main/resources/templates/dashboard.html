@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>SecureWebApp | Dashboard</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 40px;
+            margin: auto;
+            max-width: 500px;
+            border-radius: 15px;
+        }
+
+        h1 { color: #38bdf8; }
+
+        button {
+            padding: 12px 30px;
+            background: #dc2626;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>SecureWebApp</h1>
+
+    <h2>Welcome to your Dashboard!</h2>
+
+    <p>Your account is authenticated.</p>
+
+    <p>Protected resources are accessible only to logged-in users.</p>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+
+</div>
+
+</body>
+</html>
